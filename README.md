@@ -1,6 +1,6 @@
 # NY Effects
 
-![Ox, OxLite, Eeq, Deep and DeepFuzz](screenshot.png)
+![Ox, OxLite, Eeq, Deep, DeepFuzz and DeepMorph](screenshot.png)
 
 All of NY's effect plug-ins for the Mac (Audio Units) in **one installer**. Tick the ones you want:
 
@@ -12,6 +12,8 @@ All of NY's effect plug-ins for the Mac (Audio Units) in **one installer**. Tick
 - **[Deep](https://github.com/nyfiction/deep-releases)**: a bass shaper that follows every note: fuller lows, smoother mids, even loudness.
 - **[DeepFuzz](https://github.com/nyfiction/deepfuzz-releases)**: a live synth fuzz for bass guitar: your clean low end, a synth that follows your
   notes, and a fuzz.
+- **[DeepMorph](https://github.com/nyfiction/deepmorph-releases)**: a live cycle shaper for bass, voice and any instrument that plays one
+  note at a time: it redraws every cycle of the sound in another shape, also an octave down.
 
 They are free and open source.
 
